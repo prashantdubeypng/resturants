@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palm Resort — Premium Fine Dining Experience</title>
+    <meta name="description"
+        content="Experience premium dining with world-class chefs at Palm Resort. Discover our signature dishes, book a table, and indulge in luxury cuisine.">
+    <meta name="keywords" content="Palm Resort, fine dining, luxury restaurant, gourmet food, premium cuisine">
+    <meta name="author" content="Palm Resort">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">🌴</span>
+                <span class="logo-text">Swift<span class="logo-accent">Resort</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#special" class="nav-link">Special</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <path
+                            d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="btn-reserve-nav" id="navReserveBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                    </svg>
+                    <span>Reserve</span>
+                </button>
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                        <circle cx="9" cy="21" r="1" />
+                        <circle cx="20" cy="21" r="1" />
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-container">
+            <div class="hero-content" data-animate="fade-up">
+                <span class="hero-badge">✦ Premium Fine Dining ✦</span>
+                <h1 class="hero-title">
+                    Delicious Food Is<br>
+                    <span class="gradient-text">Waiting For You</span>
+                </h1>
+                <p class="hero-subtitle">Experience premium dining with world-class chefs at Palm Resort. Every dish is
+                    a masterpiece crafted with passion and the finest ingredients.</p>
+                <div class="hero-cta">
+                    <a href="#menu" class="btn btn-primary">
+                        <span>View Menu</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                            height="20">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <button class="btn btn-secondary" id="heroBookBtn">
+                        <span>Book a Table</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                            height="20">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Expert Chefs</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="200">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Menu Items</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image" data-animate="fade-left">
+                <div class="hero-image-glow"></div>
+                <div class="hero-image-wrapper">
+                    <img src="images/hero-food.png" alt="Signature gourmet pasta dish at Palm Resort" loading="eager">
+                </div>
+                <div class="hero-float-card float-card-1">
+                    <span class="float-icon">⭐</span>
+                    <div>
+                        <strong>4.9</strong>
+                        <small>2.3k Reviews</small>
+                    </div>
+                </div>
+                <div class="hero-float-card float-card-2">
+                    <span class="float-icon">🔥</span>
+                    <div>
+                        <strong>Trending</strong>
+                        <small>#1 in City</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#menu" class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-line"></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== MENU SECTION ===== -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">Our Menu</span>
+                <h2 class="section-title">Top <span class="gradient-text">List</span></h2>
+                <p class="section-subtitle">Our Signature Dishes — Curated by world-renowned chefs using the finest
+                    seasonal ingredients</p>
+            </div>
+            <div class="menu-filters" data-animate="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starter">Starters</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="dessert">Desserts</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CHEF'S SPECIAL ===== -->
+    <section class="section special-section" id="special">
+        <div class="container">
+            <div class="special-wrapper" data-animate="fade-up">
+                <div class="special-image">
+                    <div class="special-image-glow"></div>
+                    <img src="images/chef-special.png" alt="Chef's Special - Truffle Parmesan Fries">
+                    <div class="special-badge-float">
+                        <span>🏆</span>
+                        <strong>Chef's Pick</strong>
+                    </div>
+                </div>
+                <div class="special-content">
+                    <span class="section-badge">Limited Offer</span>
+                    <h2 class="section-title">Chef's <span class="gradient-text">Special</span></h2>
+                    <p class="special-desc">Our head chef's signature Truffle Parmesan Fries — hand-cut, twice-fried to
+                        golden perfection, drizzled with imported black truffle oil, and finished with aged
+                        Parmigiano-Reggiano. A symphony of texture and flavor that redefines comfort food into haute
+                        cuisine.</p>
+                    <div class="special-features">
+                        <div class="feature">
+                            <span class="feature-icon">🌿</span>
+                            <span>Fresh Organic Ingredients</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">👨‍🍳</span>
+                            <span>Crafted by Master Chef</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⏱️</span>
+                            <span>Ready in 15 Minutes</span>
+                        </div>
+                    </div>
+                    <div class="special-price">
+                        <span class="price-old">$24.99</span>
+                        <span class="price-new">$18.99</span>
+                        <span class="price-save">Save 24%</span>
+                    </div>
+                    <button class="btn btn-primary btn-lg" id="orderSpecialBtn">
+                        <span>Order Now</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                            height="20">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">What We Offer</span>
+                <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Premium services designed for an unforgettable dining experience</p>
+            </div>
+            <div class="services-grid" data-animate="fade-up">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32"
+                            height="32">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                            <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" />
+                        </svg>
+                    </div>
+                    <h3>Online Booking</h3>
+                    <p>Reserve your table in seconds with our seamless online reservation system. Choose your preferred
+                        date, time, and seating.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32"
+                            height="32">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Catering Services</h3>
+                    <p>Bring Palm Resort's culinary excellence to your events. Our catering team crafts bespoke menus
+                        for any occasion.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32"
+                            height="32">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </div>
+                    <h3>Membership & Loyalty</h3>
+                    <p>Join our exclusive loyalty program and earn points on every visit. Enjoy VIP perks, birthday
+                        rewards, and priority seating.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32"
+                            height="32">
+                            <rect x="1" y="3" width="15" height="13" />
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                            <circle cx="5.5" cy="18.5" r="2.5" />
+                            <circle cx="18.5" cy="18.5" r="2.5" />
+                        </svg>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Enjoy restaurant-quality dishes at your doorstep. Our insulated packaging ensures your meal
+                        arrives fresh and hot.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-wrapper" data-animate="fade-up">
+                <div class="about-content">
+                    <span class="section-badge">Our Story</span>
+                    <h2 class="section-title">About <span class="gradient-text">Palm Resort</span></h2>
+                    <p class="about-text">Founded in 2010, Palm Resort has been a beacon of culinary excellence,
+                        blending timeless elegance with contemporary gastronomy. Our philosophy is simple — source the
+                        finest ingredients from artisan producers, and let our world-class chefs transform them into
+                        unforgettable dining experiences.</p>
+                    <p class="about-text">Every detail at Palm Resort is curated to perfection — from our hand-selected
+                        wine collection and ambient interiors to our personalized service. We don't just serve meals; we
+                        craft memories that linger long after the last bite.</p>
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <span class="highlight-number">3</span>
+                            <span class="highlight-label">Michelin Stars</span>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight-number">100%</span>
+                            <span class="highlight-label">Organic Produce</span>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight-number">25+</span>
+                            <span class="highlight-label">Awards Won</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/about-restaurant.png" alt="Palm Resort luxury dining interior">
+                    <div class="about-image-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">Reviews</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Guests Say</span></h2>
+                <p class="section-subtitle">Stories from food lovers who made memories at Palm Resort</p>
+            </div>
+            <div class="testimonials-slider" data-animate="fade-up">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"An extraordinary culinary journey. The Wagyu tenderloin literally
+                        melted on my tongue. Every dish was a work of art. Palm Resort has redefined fine dining for
+                        me."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <strong>Sarah Mitchell</strong>
+                            <span>Food Critic, Gourmet Magazine</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"We chose Palm Resort for our anniversary and it exceeded every
+                        expectation. The ambiance, the service, the wine pairing — everything was impeccable. Simply
+                        world-class."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JR</div>
+                        <div>
+                            <strong>James Richardson</strong>
+                            <span>Loyal Guest Since 2018</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The truffle risotto is hands-down the best I've had outside of Italy.
+                        Chef Marco's attention to detail is unmatched. This is the benchmark for luxury dining."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EP</div>
+                        <div>
+                            <strong>Elena Petrova</strong>
+                            <span>Executive Chef & Blogger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="test-nav-btn" id="testPrev" aria-label="Previous testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                            height="20">
+                            <path d="M19 12H5M12 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                    <div class="test-dots" id="testDots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="test-nav-btn" id="testNext" aria-label="Next testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                            height="20">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <span class="logo-icon">🌴</span>
+                        <span class="logo-text">Palm<span class="logo-accent">Resort</span></span>
+                    </a>
+                    <p>Where culinary artistry meets timeless elegance. Every visit is an experience, every dish a
+                        masterpiece.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                                height="20">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#special">Chef's Special</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours-list">
+                        <li><span>Monday – Friday</span><span>11:00 AM – 11:00 PM</span></li>
+                        <li><span>Saturday</span><span>10:00 AM – 12:00 AM</span></li>
+                        <li><span>Sunday</span><span>10:00 AM – 10:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"
+                                height="16">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>123 Gourmet Avenue, Beverly Hills, CA 90210</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"
+                                height="16">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>+1 (310) 555-0192</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"
+                                height="16">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <span>reservations@palmresort.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.7152203584424!2d-118.40786118478285!3d34.06009898060555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc85cba2f0c5%3A0x6b2c3a2b0b0b0b0b!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1"
+                    width="100%" height="250" style="border:0;border-radius:16px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="Palm Resort Location"></iframe>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Palm Resort. All rights reserved. Crafted with ❤️ for fine dining lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BOOKING MODAL ===== -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <h2 class="modal-title">Book a <span class="gradient-text">Table</span></h2>
+            <p class="modal-subtitle">Reserve your premium dining experience</p>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guestName">Full Name</label>
+                        <input type="text" id="guestName" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guestEmail">Email</label>
+                        <input type="email" id="guestEmail" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guestDate">Date</label>
+                        <input type="date" id="guestDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guestTime">Time</label>
+                        <input type="time" id="guestTime" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guestCount">Number of Guests</label>
+                        <select id="guestCount">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guestOccasion">Occasion</label>
+                        <select id="guestOccasion">
+                            <option value="none">Select Occasion</option>
+                            <option value="birthday">Birthday</option>
+                            <option value="anniversary">Anniversary</option>
+                            <option value="business">Business Dinner</option>
+                            <option value="date">Date Night</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="guestNotes">Special Requests</label>
+                    <textarea id="guestNotes" rows="3"
+                        placeholder="Any dietary requirements or preferences..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <span>Confirm Reservation</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                        <polyline points="22 4 12 14.01 9 11.01" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== CART SIDEBAR ===== -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-sidebar" id="cartSidebar">
+            <div class="cart-header">
+                <h3>Your Order</h3>
+                <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="cart-empty">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48"
+                        height="48">
+                        <circle cx="9" cy="21" r="1" />
+                        <circle cx="20" cy="21" r="1" />
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                    </svg>
+                    <p>Your cart is empty</p>
+                    <span>Add some delicious dishes!</span>
+                </div>
+            </div>
+            <div class="cart-footer" id="cartFooter" style="display:none;">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">$0.00</strong>
+                </div>
+                <button class="btn btn-primary btn-full">
+                    <span>Proceed to Checkout</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
